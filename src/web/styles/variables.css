@@ -2,26 +2,34 @@
 
 :root {
   /* Vintage Color Palette */
-  --color-brand-primary: #5D4037; /* Deep Espresso */
-  --color-brand-secondary: #8D6E63; /* Warm Russet */
-  --color-bg-primary: #FDFBF7; /* Antique Cream */
-  --color-bg-secondary: #F5F1EA; /* Muted Parchment */
-  --color-text-primary: #2C2C2C; /* Faded Charcoal */
-  --color-text-secondary: #5F5F5F; /* Aged Grey */
-  --color-accent: #A67C52; /* Leather Gold */
+  --color-brand-primary: #5D4037;
+  /* Deep Espresso */
+  --color-brand-secondary: #8D6E63;
+  /* Warm Russet */
+  --color-bg-primary: #FDFBF7;
+  /* Antique Cream */
+  --color-bg-secondary: #F5F1EA;
+  /* Muted Parchment */
+  --color-text-primary: #2C2C2C;
+  /* Faded Charcoal */
+  --color-text-secondary: #5F5F5F;
+  /* Aged Grey */
+  --color-accent: #A67C52;
+  /* Leather Gold */
   --color-border: rgba(93, 64, 55, 0.15);
-  
+
   /* Typography */
   --font-serif: 'Cormorant Garamond', serif;
+
   --font-sans: 'Inter', sans-serif;
-  
+
   /* Spacing */
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 2rem;
   --spacing-lg: 4rem;
   --spacing-xl: 6rem;
-  
+
   /* Transitions */
   --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -39,7 +47,12 @@ body {
   line-height: 1.6;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-serif);
   font-weight: 600;
   letter-spacing: -0.02em;
